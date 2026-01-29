@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our Non-Woven Bag collection. 5 durable and cost-effective styles for retail and events.">
+    <title>Non Woven Bags - PRISHA ENTERPRISE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
+                    <i class="fa-solid fa-leaf text-green-600 text-2xl"></i>
+                    <span class="font-bold text-2xl tracking-tight text-green-900">PRISHA<span class="text-green-600">ENTERPRISE</span></span>
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html#home" class="text-gray-600 hover:text-green-600 font-medium transition duration-200">Home</a>
+                    <a href="index.html#about" class="text-gray-600 hover:text-green-600 font-medium transition duration-200">About Us</a>
+                    <a href="index.html#products" class="text-green-600 font-medium transition duration-200">Products</a>
+                    <a href="index.html#features" class="text-gray-600 hover:text-green-600 font-medium transition duration-200">Why Us?</a>
+                    <a href="index.html#contact" class="bg-green-600 text-white px-5 py-2 rounded-full font-medium hover:bg-green-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 duration-200">Get Quote</a>
+                </div>
+                 <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-green-600 focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+             <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600 hover:bg-green-50 rounded-md transition">Home</a>
+                <a href="index.html#products" class="block px-3 py-2 text-base font-medium text-green-600 font-bold hover:bg-green-50 rounded-md transition">Products</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="bg-gray-800 pt-32 pb-12 lg:pt-40 lg:pb-16 text-center text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <a href="index.html#products" class="inline-block mb-4 text-gray-300 hover:text-white transition"><i class="fa-solid fa-arrow-left mr-2"></i> Back to Categories</a>
+            <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl mb-4">Non Woven Bags</h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto">Cost-effective, reusable, and available in vibrant colors.</p>
+        </div>
+    </div>
+
+    <!-- Products Grid -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Javascript will populate 5 items -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="py-12 bg-white border-t">
+        <div class="text-center">
+             <a href="index.html#contact" class="inline-block bg-green-600 text-white px-8 py-3 rounded-full font-bold hover:bg-green-700 transition">Get a Quote for Non Woven Bags</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        const grid = document.getElementById('product-grid');
+        const items = ["D-Cut Bag", "U-Cut Bag", "Loop Handle Bag", "Box Bag", "Laminated Non-Woven"];
+        
+        items.forEach((name, index) => {
+            const i = index + 1;
+            const html = `
+                <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition duration-300 overflow-hidden group">
+                    <div class="h-64 bg-gray-200 overflow-hidden relative">
+                         <span class="absolute top-2 left-2 bg-white/90 px-2 py-1 text-xs font-bold rounded text-gray-600">#NW-${i}</span>
+                        <img src="https://images.unsplash.com/photo-1605218427368-35b86e492215?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">${name}</h3>
+                        <p class="text-sm text-gray-500 mb-4">Durable Polypropylene Fabric</p>
+                         <a href="index.html#contact" class="text-green-600 font-semibold hover:text-green-800 flex items-center">
+                            Request Price <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            `;
+            grid.innerHTML += html;
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our collection of 30+ Premium Cotton Bags. Eco-friendly, customizable, and durable options for all businesses.">
+    <title>Cotton Bags - PRISHA ENTERPRISE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Navigation (Same as other pages) -->
+    <nav class="bg-white shadow-sm fixed w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
+                    <i class="fa-solid fa-leaf text-green-600 text-2xl"></i>
+                    <span class="font-bold text-2xl tracking-tight text-green-900">PRISHA<span class="text-green-600">ENTERPRISE</span></span>
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html#home" class="text-gray-600 hover:text-green-600 font-medium transition duration-200">Home</a>
+                    <a href="index.html#about" class="text-gray-600 hover:text-green-600 font-medium transition duration-200">About Us</a>
+                    <a href="index.html#products" class="text-green-600 font-medium transition duration-200">Products</a>
+                    <a href="index.html#features" class="text-gray-600 hover:text-green-600 font-medium transition duration-200">Why Us?</a>
+                    <a href="#contact" class="bg-green-600 text-white px-5 py-2 rounded-full font-medium hover:bg-green-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 duration-200">Get Quote</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-green-600 focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600 hover:bg-green-50 rounded-md transition">Home</a>
+                <a href="index.html#products" class="block px-3 py-2 text-base font-medium text-green-600 font-bold hover:bg-green-50 rounded-md transition">Products</a>
+                <a href="index.html#contact" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-green-600 hover:bg-green-50 rounded-md transition">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="bg-green-900 pt-32 pb-12 lg:pt-40 lg:pb-16 text-center text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <a href="index.html#products" class="inline-block mb-4 text-green-200 hover:text-white transition"><i class="fa-solid fa-arrow-left mr-2"></i> Back to Categories</a>
+            <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl mb-4">Cotton Bags</h1>
+            <p class="text-xl text-green-100 max-w-2xl mx-auto">Explore our 31 unique varieties of eco-friendly cotton bags.</p>
+        </div>
+    </div>
+
+    <!-- Products Grid -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Javascript will populate 31 items here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">Interested in these bags?</h2>
+                <p class="mt-4 text-xl text-gray-500">Request a quote for any specific model ID below.</p>
+                <a href="index.html#contact" class="mt-8 inline-block bg-green-600 text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-green-700 transition">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+             <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-base text-gray-400">&copy; 2023 PRISHA ENTERPRISE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Generate 31 Cotton Bag Items
+        const grid = document.getElementById('product-grid');
+        const bagTypes = [
+            "Shopping Tote", "Grocery Bag", "Canvas Tote", "Promotional Bag", "Vegetable Bag", 
+            "Beach Bag", "Wine Bottle Bag", "Laundry Bag", "Muslin Bag", "Drawstring Pouch",
+            "Shoulder Bag", "Messenger Bag", "Gift Bag", "Jewelry Pouch", "Shoe Bag",
+            "Dust Bag", "Bread Bag", "Produce Bag", "Book Bag", "Exhibition Bag",
+            "Conference Bag", "Heavy Duty Canvas", "Lightweight Cotton", "Printed Tote", "Plain Tote",
+            "Dyed Cotton Bag", "Organic Cotton Bag", "Fair Trade Bag", "Farmers Market Bag", "Yoga Mat Bag", "Custom Size Bag"
+        ];
+
+        for (let i = 1; i <= 31; i++) {
+            const name = bagTypes[i-1] || `Cotton Bag Model ${i}`;
+            const html = `
+                <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition duration-300 overflow-hidden group">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                         <span class="absolute top-2 left-2 bg-white/90 px-2 py-1 text-xs font-bold rounded text-gray-600">#CB-${i.toString().padStart(3, '0')}</span>
+                        <img src="https://images.unsplash.com/photo-1597484662317-9bd7bdda2907?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">${name}</h3>
+                        <p class="text-sm text-gray-500 mb-3">Premium 100% Cotton</p>
+                        <a href="index.html#contact" class="text-green-600 text-sm font-semibold hover:text-green-800 flex items-center">
+                            Get Quote <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            `;
+            grid.innerHTML += html;
+        }
+    </script>
+</body>
+</html>
